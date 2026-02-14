@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justice & Co | Law Firm</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary:#1f2937;
+      --secondary:#bfa76a;
+      --light:#f9fafb;
+      --dark:#111827;
+    }
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Inter',sans-serif;color:var(--primary);background:var(--light);}
+    header{background:var(--dark);color:white;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;}
+    header h1{font-family:'Playfair Display',serif;font-size:28px;}
+    nav a{color:white;margin-left:25px;text-decoration:none;font-weight:500;}
+    nav a:hover{color:var(--secondary);}
+
+    .hero{padding:80px 8%;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;}
+    .hero h2{font-family:'Playfair Display',serif;font-size:48px;margin-bottom:20px;}
+    .hero p{font-size:18px;line-height:1.6;margin-bottom:30px;}
+    .btn{display:inline-block;padding:14px 30px;background:var(--secondary);color:var(--dark);text-decoration:none;font-weight:600;border-radius:6px;}
+    .btn:hover{opacity:0.9;}
+
+    .section{padding:70px 8%;}
+    .section h3{text-align:center;font-family:'Playfair Display',serif;font-size:36px;margin-bottom:50px;}
+
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;}
+    .card{background:white;padding:30px;border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.08);}
+    .card h4{margin-bottom:12px;font-size:20px;}
+
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;}
+    .about p{font-size:17px;line-height:1.7;}
+
+    .contact{background:var(--dark);color:white;border-radius:16px;padding:50px;display:grid;grid-template-columns:1fr 1fr;gap:40px;}
+    .contact input,.contact textarea{width:100%;padding:14px;border:none;border-radius:6px;margin-bottom:15px;font-family:'Inter',sans-serif;}
+    .contact button{width:100%;padding:14px;background:var(--secondary);border:none;border-radius:6px;font-weight:600;cursor:pointer;}
+
+    footer{background:#0b1220;color:#9ca3af;text-align:center;padding:20px;margin-top:60px;}
+
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .about{grid-template-columns:1fr;}
+      .contact{grid-template-columns:1fr;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Justice & Co</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#services">Practice Areas</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Trusted Legal Solutions</h2>
+    <p>Justice & Co is a full-service law firm providing expert legal representation with integrity, professionalism, and dedication to justice.</p>
+    <a href="#contact" class="btn">Book a Consultation</a>
+  </div>
+  <div>
+    <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f" alt="Law" style="width:100%;border-radius:18px;">
+  </div>
+</section>
+
+<section id="services" class="section">
+  <h3>Practice Areas</h3>
+  <div class="services">
+    <div class="card"><h4>Corporate Law</h4><p>Business formation, contracts, compliance, and advisory services.</p></div>
+    <div class="card"><h4>Criminal Defense</h4><p>Strong defense strategies protecting your rights and freedom.</p></div>
+    <div class="card"><h4>Family Law</h4><p>Divorce, custody, inheritance, and family dispute resolution.</p></div>
+    <div class="card"><h4>Property Law</h4><p>Real estate, land disputes, and property documentation.</p></div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h3>About Our Firm</h3>
+  <div class="about">
+    <p>With years of courtroom experience and legal excellence, Justice & Co is committed to delivering clear legal advice and powerful representation. Our mission is to protect our clients' interests while upholding the highest ethical standards.</p>
+    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216" alt="Team" style="width:100%;border-radius:18px;">
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h3>Contact Us</h3>
+  <div class="contact">
+    <div>
+      <h4>Get in Touch</h4>
+      <p>📍 Lahore, Pakistan</p>
+      <p>📞 +92 300 0000000</p>
+      <p>✉️ info@justiceco.com</p>
+    </div>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2026 Justice & Co. All Rights Reserved.
+</footer>
+
+</body>
+</html>
